@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>J.V</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <main class="wrapper">
+    <header class="hero">
+      <h1 class="title">Increíble juego de cazar el círculo</h1>
+      <ul class="tips">
+        <li><span>P (o botón) para <b>pausar</b> y reanudar</span></li>
+        <li><span>R para <b>reiniciar</b></span></li>
+        <li><span>D para <b>modo difícil</b></span></li>
+      </ul>
+    </header>
+
+    <section class="game-card">
+      <div class="topbar">
+        <div class="pill">
+          <span id="scoreLbl">Puntos: 0</span>
+        </div>
+        <div class="pill alt">
+          <span id="modeLbl">Modo: NORMAL</span>
+        </div>
+      </div>
+
+      <div class="progress">
+        <div id="timeBar" class="progress__bar"></div>
+      </div>
+
+      <canvas id="gameCanvas" aria-label="Zona de juego"></canvas>
+
+      <div class="controls">
+        <button id="btnPause" class="btn">Pausa</button>
+        <button id="btnReset" class="btn">Reiniciar</button>
+        <button id="btnHard"  class="btn">Difícil</button>
+      </div>
+    </section>
+
+    <footer class="footnote">
+      <p>Haz clic dentro del círculo para sumar puntos. Bonus dorado vale x3. ¡Encadena golpes rápidos para subir el combo!</p>
+    </footer>
+  </main>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
